@@ -1,7 +1,11 @@
-### 微信小游戏相关
+## 微信小游戏相关
 
-- [简介](Home)
-    - [FAQ | 课程常见疑问解答](https://github.com/AIHackers/DeepLearning101-002/issues/1) 
+- [主页](Home)
+
+### 官方
+- [教程](https://mp.weixin.qq.com/debug/wxagame/dev/index.html?t=20171228)
+- [API](https://mp.weixin.qq.com/debug/wxagame/dev/document/media/canvas/createCanvas.html?t=20171228)
+- [工具](https://mp.weixin.qq.com/debug/wxagame/dev/devtools/download.html?t=20171228)
 
 ### 游戏引擎
 
@@ -23,6 +27,3 @@
     - [中文文案排版指北](https://github.com/mzlogin/chinese-copywriting-guidelines)
 
 [![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)
-- 工具链
-    - [在 Docker 下使用 Tensorboard](DLToolsTensorboard)
-
