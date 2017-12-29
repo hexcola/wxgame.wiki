@@ -2,11 +2,6 @@
 
 - [主页](Home)
 
-### 官方
-- [教程](https://mp.weixin.qq.com/debug/wxagame/dev/index.html?t=20171228)
-- [API](https://mp.weixin.qq.com/debug/wxagame/dev/document/media/canvas/createCanvas.html?t=20171228)
-- [工具](https://mp.weixin.qq.com/debug/wxagame/dev/devtools/download.html?t=20171228)
-
 ### 游戏引擎
 
 - [Cocos](Cocos)
@@ -15,6 +10,11 @@
 - [Egret](Egret)
 - [3D - Three.js](Three.js)
 
+### 游戏资源
+
+- [音频](Audio)
+- [动画](Animation)
+- [图片](Spirit)
 
 ### GitHub 协作
 
