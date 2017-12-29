@@ -12,7 +12,8 @@
 - [Cocos](Cocos)
 - [Laya](Laya)
 - [Phaser](Phaser)
-- [Three.js](Three.js)
+- [Egret](Egret)
+- [3D - Three.js](Three.js)
 
 
 ### GitHub 协作
