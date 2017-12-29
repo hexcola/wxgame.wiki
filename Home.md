@@ -1,1 +1,5 @@
-Welcome to the wxgame wiki!
+微信小游戏开发 Wiki
+
+- [教程](https://mp.weixin.qq.com/debug/wxagame/dev/index.html?t=20171228)
+- [API](https://mp.weixin.qq.com/debug/wxagame/dev/document/media/canvas/createCanvas.html?t=20171228)
+- [工具](https://mp.weixin.qq.com/debug/wxagame/dev/devtools/download.html?t=20171228)
