@@ -1,0 +1,6 @@
+- [官网](http://www.cocos2d-x.org/)
+- [Getting Started](http://www.cocos2d-x.org/learn)
+
+**重要报道**
+
+- [CocosCreator 1.8 发布，完美支持微信小游戏](http://forum.cocos.com/t/cocoscreator-1-8/54789)
