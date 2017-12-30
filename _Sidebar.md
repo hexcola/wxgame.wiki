@@ -12,6 +12,7 @@
 
 ### 游戏资源
 
+- [概念设计](Concept)
 - [音频](Audio)
 - [动画](Animation)
 - [图片](Texture)
