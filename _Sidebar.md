@@ -14,7 +14,8 @@
 
 - [音频](Audio)
 - [动画](Animation)
-- [图片](Spirit)
+- [图片](Texture)
+- [字体](Font)
 
 ### GitHub 协作
 
