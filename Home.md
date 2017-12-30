@@ -3,3 +3,8 @@
 - [教程](https://mp.weixin.qq.com/debug/wxagame/dev/index.html?t=20171228)
 - [API](https://mp.weixin.qq.com/debug/wxagame/dev/document/media/canvas/createCanvas.html?t=20171228)
 - [工具](https://mp.weixin.qq.com/debug/wxagame/dev/devtools/download.html?t=20171228)
+
+## 综合类游戏开发资讯
+
+- [gamasutra](https://www.gamasutra.com/)
+- [Indienova](https://indienova.com/)
