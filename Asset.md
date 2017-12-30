@@ -1,18 +1,20 @@
-## 概念设计
+## 综合
 
-- [人体结构 迈克尔·汉普顿 解刨学](http://list.youku.com/albumlist/show?id=17765327&ascending=1&page=1)
+- [Open Game Art](https://opengameart.org/) **免费**
+- [Scirra](https://www.scirra.com/store) - **商业**
+- [Reiner's Tilesets](http://www.reinerstilesets.de/) **免费**  Free Game Graphics, Freeware Games
+
+## 图标资源
+
+- [Game-icons.net](http://game-icons.net/)
 
 ## 图片资源
 
-### 免费
-
-### 商业
-
-- [Super Game Asset](http://www.supergameasset.com/)
-- [GameDev Market](https://www.gamedevmarket.net/)
-- [envato market](https://graphicriver.net/category/game-assets/)
-- [Game Art Partners](https://gameartpartners.com/)
-- [KENNEY](http://kenney.nl/assets)
+- [Super Game Asset](http://www.supergameasset.com/) **商业**
+- [GameDev Market](https://www.gamedevmarket.net/) **商业**
+- [envato market](https://graphicriver.net/category/game-assets/) **商业**
+- [Game Art Partners](https://gameartpartners.com/) **商业**
+- [KENNEY](http://kenney.nl/assets) **商业**
 
 ## 音频资源
 
