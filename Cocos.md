@@ -1,5 +1,6 @@
 - [官网](http://www.cocos2d-x.org/)
 - [Getting Started](http://www.cocos2d-x.org/learn)
+- [下载](http://cocos2d-x.org/creator)
 
 **重要报道**
 
